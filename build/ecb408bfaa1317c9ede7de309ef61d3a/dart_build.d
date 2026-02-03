@@ -1,0 +1,1 @@
+ /Users/thanathorn/Desktop/Y3.2/mobile\ app/flutter-provider-shopper/build/ecb408bfaa1317c9ede7de309ef61d3a/dart_build_result.json: 
