@@ -15,6 +15,7 @@ import 'package:provider_shopper/screens/cart.dart';
 import 'package:provider_shopper/screens/catalog.dart';
 import 'package:provider_shopper/screens/login.dart';
 import 'package:window_size/window_size.dart';
+import 'package:provider_shopper/screens/purchase_summary.dart';
 
 void main() {
   setupWindow();
@@ -52,6 +53,10 @@ GoRouter router() {
         builder: (context, state) => const MyCatalog(),
         routes: [
           GoRoute(path: 'cart', builder: (context, state) => const MyCart()),
+          GoRoute(
+            path: 'summary',
+            builder: (context, state) => const PurchaseSummary(),
+          ),
         ],
       ),
     ],
